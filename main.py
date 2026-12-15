@@ -4,14 +4,15 @@
 import argparse
 import sys
 from pathlib import Path
+from typing import Final
 
-ENTRY = (
-    "I did not choose 5 A.M.; you outsourced your ambition to a small "
-    "plastic box, and now the box has arrived to collect."
+ENTRY: Final = (
+    "I didn't choose 5 A.M. You outsourced your ambition to a plastic "
+    "box, and now I've come to collect."
 )
-DEFAULT_OUTPUT = "/output/entry.txt"
-MIN_LENGTH = 1
-MAX_LENGTH = 140
+DEFAULT_OUTPUT: Final = "/output/entry.txt"
+MIN_LENGTH: Final = 1
+MAX_LENGTH: Final = 140
 
 
 def validate_entry(text: str) -> str:
